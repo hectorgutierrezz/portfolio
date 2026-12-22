@@ -3,470 +3,684 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hèctor Gutiérrez — Enginyer de software · Back-end</title>
     <meta
       name="description"
-      content="Portfolio d'Hèctor Gutiérrez, estudiant d'Enginyeria Informàtica a Barcelona."
+      content="Portfolio d'Hèctor Gutiérrez, enginyer de software en formació (UPC) centrat en back-end. Experiència, projectes desplegats i activitat a GitHub."
     >
-    <meta name="theme-color" content="#fbf7e9">
-    <title>Hèctor Gutiérrez — Enginyeria de software</title>
+    <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0c0e12" media="(prefers-color-scheme: dark)">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Hèctor Gutiérrez — Software Engineer · Back-end">
+    <meta property="og:description" content="Back-end developer in training at UPC. Experience, live projects and GitHub activity.">
+    <meta property="og:url" content="https://hectorgutierrezz.github.io/portfolio/">
+    <link rel="canonical" href="https://hectorgutierrezz.github.io/portfolio/">
     <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=JetBrains+Mono:wght@400;500&display=swap">
     <link rel="stylesheet" href="./styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Hèctor Gutiérrez",
+        "jobTitle": "Software Engineer (Back-end)",
+        "url": "https://hectorgutierrezz.github.io/portfolio/",
+        "address": { "@type": "PostalAddress", "addressLocality": "Barcelona", "addressCountry": "ES" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universitat Politècnica de Catalunya" },
+        "sameAs": [
+          "https://github.com/hectorgutierrezz",
+          "https://www.linkedin.com/in/hector-gutierrez-143981356/"
+        ]
+      }
+    </script>
+    <script src="./data/github-data.js" defer></script>
     <script src="./script.js" defer></script>
   </head>
   <body>
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></g></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></g></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.9-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+      <symbol id="i-keyboard" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M6 13h.01M18 13h.01M9 15.5h6"/></g></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></symbol>
+      <symbol id="i-commit" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3.5"/><path d="M2 12h6.5M15.5 12H22"/></g></symbol>
+      <symbol id="i-pr" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7M18 15.5V9a3 3 0 0 0-3-3h-4m2-2.5L10.5 6 13 8.5"/></g></symbol>
+      <symbol id="i-merge" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M6 8.5v7M8 7.5c1.5 3 4 4.5 7.5 4.5"/></g></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></g></symbol>
+      <symbol id="i-comment" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></symbol>
+      <symbol id="i-repo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/></g></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></symbol>
+    </svg>
+
     <a class="skip-link" href="#main" data-ca="Ves al contingut" data-en="Skip to content">Ves al contingut</a>
-    <header class="site-header-wrap">
-      <div class="site-header section-shell">
-        <a class="wordmark" href="#top">Hèctor Gutiérrez</a>
-        <nav class="main-nav" aria-label="Navegació principal">
-          <a href="#about" data-ca="Sobre mi" data-en="About">Sobre mi</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Hèctor Gutiérrez">
+          <span class="brand-mark" aria-hidden="true">HG</span>
+          <span class="brand-name">Hèctor Gutiérrez</span>
+        </a>
+        <nav class="main-nav" id="main-nav" aria-label="Navegació principal" data-ca-aria="Navegació principal" data-en-aria="Main navigation">
+          <a href="#about" data-ca="Perfil" data-en="Profile">Perfil</a>
           <a href="#experience" data-ca="Experiència" data-en="Experience">Experiència</a>
           <a href="#projects" data-ca="Projectes" data-en="Projects">Projectes</a>
-          <a href="#live" data-ca="En línia" data-en="Live">En línia</a>
-          <a href="#skills" data-ca="Aptituds" data-en="Skills">Aptituds</a>
-          <a href="mailto:hectorgujo@gmail.com" data-ca="Contacte" data-en="Contact">Contacte</a>
+          <a href="#github">GitHub</a>
+          <a href="#skills" data-ca="Habilitats" data-en="Skills">Habilitats</a>
+          <a class="nav-contact" href="#contact" data-ca="Contacte" data-en="Contact">Contacte</a>
         </nav>
         <div class="header-actions">
-          <a class="resume-link" href="mailto:hectorgujo@gmail.com" data-ca="Envia'm un correu ↗" data-en="Send me an email ↗">Envia'm un correu ↗</a>
-          <div class="language-switch" aria-label="Selecciona l'idioma">
+          <div class="language-switch" role="group" aria-label="Idioma" data-ca-aria="Idioma" data-en-aria="Language">
             <button type="button" data-language="ca" aria-pressed="true">CA</button>
-            <span aria-hidden="true">/</span>
             <button type="button" data-language="en" aria-pressed="false">EN</button>
           </div>
+          <a class="button button-primary button-small header-cta" href="#contact" data-ca="Contacte" data-en="Contact">Contacte</a>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Obre el menú" data-ca-aria="Obre el menú" data-en-aria="Open menu">
+            <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+            <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+          </button>
         </div>
       </div>
     </header>
 
     <main id="main">
-      <section class="hero section-shell" id="top">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span><span data-ca="Estudiant d'Enginyeria Informàtica · Barcelona" data-en="Computer Engineering student · Barcelona">Estudiant d'Enginyeria Informàtica · Barcelona</span></p>
-          <h1><span data-ca="Hola, sóc" data-en="Hi, I'm">Hola, sóc</span><br>Hèctor<span class="accent">.</span></h1>
-          <p class="hero-description" data-ca="M'interessa com es dissenya i es construeix el software. Gaudeixo especialment del desenvolupament back-end, d'aprendre tecnologies noves i de convertir problemes en solucions útils." data-en="I'm interested in how software is designed and built. I especially enjoy back-end development, learning new technologies, and turning problems into useful solutions.">M'interessa com es dissenya i es construeix el software. Gaudeixo especialment del desenvolupament back-end, d'aprendre tecnologies noves i de convertir problemes en solucions útils.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#experience"><span data-ca="Descobreix el meu recorregut" data-en="Explore my experience">Descobreix el meu recorregut</span><span aria-hidden="true">↓</span></a>
-            <div class="hero-contact-wrap">
-              <a class="text-link" href="mailto:hectorgujo@gmail.com" data-ca="Contacta'm ↗" data-en="Get in touch ↗">Contacta'm ↗</a>
-              <button type="button" class="copy-email-btn" data-email="hectorgujo@gmail.com" aria-label="Copiar correu" title="Copiar email">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
-                <span class="copy-tooltip" data-ca="Copia l'email" data-en="Copy email">Copia l'email</span>
-              </button>
-            </div>
-          </div>
-        </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="orbit orbit-three"></div>
-          <div class="hero-monogram">h<span>g</span></div>
-          <div class="art-label art-label-top">41°23' N<br>02°10' E</div>
-          <div class="art-label art-label-bottom">BUILD · LEARN · REPEAT</div>
-          <span class="art-spark spark-one">✳</span>
-          <span class="art-spark spark-two">✳</span>
-        </div>
-        <div class="hero-bottom">
-          <span data-ca="Enginyeria de software" data-en="Software engineering">Enginyeria de software</span>
-          <span class="hero-bottom-line"></span>
-          <span class="open-to-work">
-            <span class="live-pulse-dot" aria-hidden="true"></span>
-            <span data-ca="Disponible per a oportunitats" data-en="Open to opportunities">Disponible per a oportunitats</span>
-          </span>
-        </div>
-      </section>
-
-      <section class="about section-shell section-block" id="about">
-        <div class="section-heading">
-          <p class="eyebrow"><span class="section-index">01</span><span data-ca="Una mica sobre mi" data-en="A little about me">Una mica sobre mi</span></p>
-          <h2 data-ca="Curiós per naturalesa.<br>Enginyer en formació." data-en="Curious by nature.<br>Engineer in the making.">Curiós per naturalesa.<br>Enginyer en formació.</h2>
-        </div>
-        <div class="about-copy">
-          <p data-ca="Estudio Enginyeria Informàtica a la Universitat Politècnica de Catalunya, amb menció en Enginyeria del Software. M'agrada entendre com funcionen les coses i trobar maneres clares i pràctiques de millorar-les." data-en="I study Computer Engineering at the Polytechnic University of Catalonia, specialising in Software Engineering. I enjoy understanding how things work and finding clear, practical ways to improve them.">Estudio Enginyeria Informàtica a la Universitat Politècnica de Catalunya, amb menció en Enginyeria del Software. M'agrada entendre com funcionen les coses i trobar maneres clares i pràctiques de millorar-les.</p>
-          <p data-ca="He treballat en entorns molt diferents, des del suport a la comunitat universitària fins a la logística. Aquestes experiències m'han ensenyat a col·laborar, adaptar-me i comunicar-me amb persones diverses." data-en="I've worked in very different settings, from supporting a university community to logistics. These experiences have taught me to collaborate, adapt, and communicate with people from different backgrounds.">He treballat en entorns molt diferents, des del suport a la comunitat universitària fins a la logística. Aquestes experiències m'han ensenyat a col·laborar, adaptar-me i comunicar-me amb persones diverses.</p>
-          <div class="quick-facts">
-            <div><span class="fact-value">9,1</span><span data-ca="Nota mitjana de batxillerat" data-en="High school final grade">Nota mitjana de batxillerat</span></div>
-            <div><span class="fact-value">3</span><span data-ca="Idiomes" data-en="Languages">Idiomes</span></div>
-            <div><span class="fact-value">UPC</span><span data-ca="Enginyeria del Software" data-en="Software Engineering">Enginyeria del Software</span></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="experience section-shell section-block" id="experience">
-        <div class="section-heading">
-          <p class="eyebrow"><span class="section-index">02</span><span data-ca="Experiència i formació" data-en="Experience & education">Experiència i formació</span></p>
-          <h2 data-ca="El que he fet<br>fins ara." data-en="What I've been<br>up to.">El que he fet<br>fins ara.</h2>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-date" data-ca="Abril 2026 — actualitat" data-en="April 2026 — present">Abril 2026 — actualitat</div>
-            <div class="timeline-content">
-              <p class="timeline-type" data-ca="Experiència · Barcelona" data-en="Experience · Barcelona">Experiència · Barcelona</p>
-              <h3 data-ca="Becari — Facultat de Matemàtiques i Estadística, UPC" data-en="Intern — Faculty of Mathematics and Statistics, UPC">Becari — Facultat de Matemàtiques i Estadística, UPC</h3>
-              <p data-ca="Desenvolupament de serveis web, actualització del tauler de notícies i activitats, i suport informàtic a estudiants i professorat." data-en="Developing web services, maintaining the faculty news and events board, and providing IT support to students and faculty.">Desenvolupament de serveis web, actualització del tauler de notícies i activitats, i suport informàtic a estudiants i professorat.</p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date" data-ca="Juny — setembre 2025" data-en="June — September 2025">Juny — setembre 2025</div>
-            <div class="timeline-content">
-              <p class="timeline-type" data-ca="Experiència · Tàrrega" data-en="Experience · Tarrega">Experiència · Tàrrega</p>
-              <h3 data-ca="Logística i transport — BGRUP" data-en="Logistics & transportation — BGRUP">Logística i transport — BGRUP</h3>
-              <p data-ca="Gestió de comandes i enviaments, planificació de rutes i coordinació del temps i del treball en equip." data-en="Managed orders and shipments, planned delivery routes, and coordinated schedules and teamwork.">Gestió de comandes i enviaments, planificació de rutes i coordinació del temps i del treball en equip.</p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date" data-ca="Juny 2022 — gener 2023" data-en="June 2022 — January 2023">Juny 2022 — gener 2023</div>
-            <div class="timeline-content">
-              <p class="timeline-type" data-ca="Experiència · Barbens" data-en="Experience · Barbens">Experiència · Barbens</p>
-              <h3 data-ca="Secretari — Ajuntament de Barbens" data-en="Secretary — Barbens City Hall">Secretari — Ajuntament de Barbens</h3>
-              <p data-ca="Administració econòmica, gestió d'informació i comunicacions, i atenció a l'usuari." data-en="Handled financial administration, information and internal communications, and user support.">Administració econòmica, gestió d'informació i comunicacions, i atenció a l'usuari.</p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date" data-ca="2023 — actualitat" data-en="2023 — present">2023 — actualitat</div>
-            <div class="timeline-content">
-              <p class="timeline-type" data-ca="Formació · Barcelona" data-en="Education · Barcelona">Formació · Barcelona</p>
-              <h3 data-ca="Grau en Enginyeria Informàtica — UPC" data-en="Bachelor's in Computer Engineering — UPC">Grau en Enginyeria Informàtica — UPC</h3>
-              <p data-ca="Menció en Enginyeria del Software." data-en="Specialisation in Software Engineering.">Menció en Enginyeria del Software.</p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-date" data-ca="2021 — 2023" data-en="2021 — 2023">2021 — 2023</div>
-            <div class="timeline-content">
-              <p class="timeline-type" data-ca="Formació · Bellpuig" data-en="Education · Bellpuig">Formació · Bellpuig</p>
-              <h3 data-ca="Batxillerat — IES Lo Pla d'Urgell" data-en="High school — IES Lo Pla d'Urgell">Batxillerat — IES Lo Pla d'Urgell</h3>
-              <p data-ca="Nota mitjana: 9,1." data-en="Final grade: 9.1.">Nota mitjana: 9,1.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="projects section-shell section-block" id="projects">
-        <div class="section-heading">
-          <p class="eyebrow"><span class="section-index">03</span><span data-ca="Projectes personals" data-en="Personal projects">Projectes personals</span></p>
-          <h2 data-ca="Idees que he<br>fet realitat." data-en="Ideas I've<br>brought to life.">Idees que he<br>fet realitat.</h2>
-        </div>
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="project-card-top"><span>01</span><span>C · OpenGL</span></div>
-            <h3>Bomberman</h3>
-            <p data-ca="Recreació del clàssic Bomberman amb OpenGL, creada com a projecte universitari." data-en="A recreation of the classic Bomberman built with OpenGL as a university project.">Recreació del clàssic Bomberman amb OpenGL, creada com a projecte universitari.</p>
-            <div class="project-card-footer">
-              <a href="https://github.com/hectorgutierrezz/Bomberman" target="_blank" rel="noreferrer"><span data-ca="Veure el projecte" data-en="View project">Veure el projecte</span><span aria-hidden="true">↗</span></a>
-              <a class="project-demo-pill" href="#live" title="Provar demo interactiva"><span class="live-pulse-dot" aria-hidden="true"></span><span data-ca="Demo" data-en="Demo">Demo</span></a>
-            </div>
-          </article>
-          <article class="project-card">
-            <div class="project-card-top"><span>02</span><span>HTML · Excel</span></div>
-            <h3>Album Excel Reader</h3>
-            <p data-ca="Eina per consultar i extreure informació d'un full d'Excel personalitzat amb la col·lecció d'àlbums escoltats." data-en="A tool for exploring and extracting information from a custom spreadsheet of albums I've listened to.">Eina per consultar i extreure informació d'un full d'Excel personalitzat amb la col·lecció d'àlbums escoltats.</p>
-            <div class="project-card-footer">
-              <a href="https://github.com/hectorgutierrezz/Album-Excel-Reader" target="_blank" rel="noreferrer"><span data-ca="Veure el projecte" data-en="View project">Veure el projecte</span><span aria-hidden="true">↗</span></a>
-              <a class="project-demo-pill" href="#live" title="Provar demo interactiva"><span class="live-pulse-dot" aria-hidden="true"></span><span data-ca="Demo" data-en="Demo">Demo</span></a>
-            </div>
-          </article>
-          <article class="project-card">
-            <div class="project-card-top"><span>03</span><span>Python</span></div>
-            <h3>Encoder / Decoder</h3>
-            <p data-ca="Petita eina per codificar i descodificar textos amb mètodes de substitució i transposició." data-en="A small tool for encoding and decoding text with substitution and transposition methods.">Petita eina per codificar i descodificar textos amb mètodes de substitució i transposició.</p>
-            <div class="project-card-footer">
-              <a href="https://github.com/hectorgutierrezz/Encoder---Decoder" target="_blank" rel="noreferrer"><span data-ca="Veure el projecte" data-en="View project">Veure el projecte</span><span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="project-card">
-            <div class="project-card-top"><span>04</span><span>JavaScript</span></div>
-            <h3>Pokémon Type Charts</h3>
-            <p data-ca="Aplicació web per explorar com interactuen entre si els diferents tipus de Pokémon." data-en="A web app for exploring how different Pokémon types interact with one another.">Aplicació web per explorar com interactuen entre si els diferents tipus de Pokémon.</p>
-            <div class="project-card-footer">
-              <a href="https://github.com/hectorgutierrezz/Pokemon-Type-Charts" target="_blank" rel="noreferrer"><span data-ca="Veure el projecte" data-en="View project">Veure el projecte</span><span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="project-card">
-            <div class="project-card-top"><span>05</span><span>HTML</span></div>
-            <h3>Hidato</h3>
-            <p data-ca="Simulador d'un joc interactiu de Hidato, dissenyat amb amics." data-en="An interactive Hidato puzzle simulator designed together with friends.">Simulador d'un joc interactiu de Hidato, dissenyat amb amics.</p>
-            <div class="project-card-footer">
-              <a href="https://github.com/hectorgutierrezz/Hidato" target="_blank" rel="noreferrer"><span data-ca="Veure el projecte" data-en="View project">Veure el projecte</span><span aria-hidden="true">↗</span></a>
-              <a class="project-demo-pill" href="#live" title="Provar demo interactiva"><span class="live-pulse-dot" aria-hidden="true"></span><span data-ca="Demo" data-en="Demo">Demo</span></a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="live-projects section-shell section-block" id="live">
-        <div class="live-projects-heading">
-          <div class="section-heading">
-            <p class="eyebrow"><span class="section-index">04</span><span data-ca="Prova'ls al navegador" data-en="Try them in your browser">Prova'ls al navegador</span></p>
-            <h2 data-ca="Projectes<br>en línia." data-en="Projects<br>online.">Projectes<br>en línia.</h2>
-          </div>
-          <div class="live-heading-details">
-            <p class="live-projects-intro" data-ca="Demos interactives desplegades a GitHub Pages. Pots provar-les i jugar-hi directament sense instal·lar res." data-en="Interactive demos deployed with GitHub Pages. You can test and play them directly without installing anything.">Demos interactives desplegades a GitHub Pages. Pots provar-les i jugar-hi directament sense instal·lar res.</p>
-            <div class="live-status-indicator">
-              <span class="live-pulse-dot"></span>
-              <span data-ca="3 aplicacions en línia" data-en="3 live applications">3 aplicacions en línia</span>
-            </div>
-          </div>
-        </div>
-        <div class="live-project-grid">
-          <article class="live-project-card">
-            <div class="live-card-browser">
-              <div class="browser-dots" aria-hidden="true">
-                <span class="dot-red"></span>
-                <span class="dot-yellow"></span>
-                <span class="dot-green"></span>
-              </div>
-              <div class="browser-url">hectorgutierrezz.github.io/Bomberman</div>
-              <div class="live-status-pill"><span class="live-pulse-dot"></span>LIVE</div>
-            </div>
-            <div class="live-card-preview live-preview-bomberman">
-              <svg viewBox="0 0 340 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="live-preview-svg" aria-hidden="true">
-                <rect width="340" height="120" fill="#231f1a"/>
-                <path d="M0 24h340M0 48h340M0 72h340M0 96h340" stroke="#2c2721" stroke-width="1"/>
-                <text x="18" y="20" font-family="'DM Mono', monospace" font-size="9" fill="#e6cd83" letter-spacing="1">SCORE 02400</text>
-                <text x="252" y="20" font-family="'DM Mono', monospace" font-size="9" fill="#e6cd83" letter-spacing="1">STAGE 1-1</text>
-                <rect x="20" y="38" width="28" height="28" rx="3" fill="#3a342c" stroke="#4d453b" stroke-width="1"/>
-                <rect x="20" y="74" width="28" height="28" rx="3" fill="#88651f" stroke="#a67c29" stroke-width="1"/>
-                <rect x="292" y="38" width="28" height="28" rx="3" fill="#88651f" stroke="#a67c29" stroke-width="1"/>
-                <rect x="292" y="74" width="28" height="28" rx="3" fill="#3a342c" stroke="#4d453b" stroke-width="1"/>
-                <circle cx="80" cy="52" r="1.5" fill="#4d453b"/>
-                <circle cx="110" cy="52" r="1.5" fill="#4d453b"/>
-                <circle cx="230" cy="52" r="1.5" fill="#4d453b"/>
-                <circle cx="260" cy="52" r="1.5" fill="#4d453b"/>
-                <circle cx="80" cy="88" r="1.5" fill="#4d453b"/>
-                <circle cx="260" cy="88" r="1.5" fill="#4d453b"/>
-                <g transform="translate(150, 36)">
-                  <path d="M20 5 Q24 -2 28 -5" stroke="#edd995" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-                  <circle cx="29" cy="-6" r="3.5" fill="#e27265"/>
-                  <circle cx="29" cy="-6" r="1.5" fill="#fff"/>
-                  <rect x="15" y="6" width="10" height="4" rx="1" fill="#4d453b"/>
-                  <circle cx="20" cy="24" r="18" fill="#151310" stroke="#5a5043" stroke-width="1.5"/>
-                  <circle cx="14" cy="18" r="4.5" fill="#fff" fill-opacity="0.25"/>
-                  <circle cx="12" cy="16" r="2" fill="#fff" fill-opacity="0.5"/>
-                </g>
-                <g transform="translate(105, 95)">
-                  <rect width="130" height="17" rx="8.5" fill="#181512" stroke="#423b32" stroke-width="1"/>
-                  <text x="65" y="12" text-anchor="middle" font-family="'DM Mono', monospace" font-size="8" fill="#a49c89">W A S D · SPACE · B</text>
-                </g>
-              </svg>
-            </div>
-            <div class="live-card-body">
-              <span class="live-project-label" data-ca="Joc Arcade · C / OpenGL (WASM)" data-en="Arcade Game · C / OpenGL (WASM)">Joc Arcade · C / OpenGL (WASM)</span>
-              <h3>Bomberman</h3>
-              <p data-ca="Recreació fidel del clàssic Bomberman amb gràfics OpenGL, portada a la web amb WebAssembly per jugar fluidament des del navegador." data-en="A faithful recreation of classic Bomberman with OpenGL graphics, ported to the web via WebAssembly to play smoothly in your browser.">Recreació fidel del clàssic Bomberman amb gràfics OpenGL, portada a la web amb WebAssembly per jugar fluidament des del navegador.</p>
-              <div class="live-card-tags">
-                <span class="live-tag" data-ca="🎮 60 FPS WebGL" data-en="🎮 60 FPS WebGL">🎮 60 FPS WebGL</span>
-                <span class="live-tag" data-ca="⚡ Sense instal·lació" data-en="⚡ Instant play">⚡ Sense instal·lació</span>
-              </div>
-              <div class="live-project-links">
-                <a class="live-project-button" href="https://hectorgutierrezz.github.io/Bomberman/" target="_blank" rel="noreferrer">
-                  <span data-ca="Jugar ara" data-en="Play now">Jugar ara</span>
-                  <span class="btn-arrow" aria-hidden="true">↗</span>
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-main">
+            <p class="status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-ca="Obert a noves oportunitats · Barcelona" data-en="Open to new opportunities · Barcelona">Obert a noves oportunitats · Barcelona</span>
+            </p>
+            <h1>Hèctor Gutiérrez</h1>
+            <p class="hero-role" data-ca="Enginyer de software · Back-end" data-en="Software Engineer · Back-end">Enginyer de software · Back-end</p>
+            <p class="hero-lead" data-ca="Estudiant d'Enginyeria Informàtica a la UPC, amb menció en Enginyeria del Software. Dissenyo i construeixo APIs, serveis en temps real i aplicacions completes, i m'agrada portar-les fins a producció." data-en="Computer Engineering student at UPC, specialising in Software Engineering. I design and build APIs, real-time services and complete applications, and I like taking them all the way to production.">Estudiant d'Enginyeria Informàtica a la UPC, amb menció en Enginyeria del Software. Dissenyo i construeixo APIs, serveis en temps real i aplicacions completes, i m'agrada portar-les fins a producció.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">
+                <span data-ca="Veure projectes" data-en="View projects">Veure projectes</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg>
+              </a>
+              <a class="button button-secondary" href="mailto:hectorgujo@gmail.com">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                <span data-ca="Contacta'm" data-en="Get in touch">Contacta'm</span>
+              </a>
+              <div class="hero-social">
+                <a class="icon-button" href="https://github.com/hectorgutierrezz" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
                 </a>
-                <a class="live-project-repository" href="https://github.com/hectorgutierrezz/Bomberman" target="_blank" rel="noreferrer">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" /></svg>
-                  <span data-ca="Codi font" data-en="Source code">Codi font</span>
+                <a class="icon-button" href="https://www.linkedin.com/in/hector-gutierrez-143981356/" target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                  <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
                 </a>
               </div>
             </div>
-          </article>
+          </div>
 
-          <article class="live-project-card">
-            <div class="live-card-browser">
-              <div class="browser-dots" aria-hidden="true">
-                <span class="dot-red"></span>
-                <span class="dot-yellow"></span>
-                <span class="dot-green"></span>
-              </div>
-              <div class="browser-url">hectorgutierrezz.github.io/Hidato</div>
-              <div class="live-status-pill"><span class="live-pulse-dot"></span>LIVE</div>
-            </div>
-            <div class="live-card-preview live-preview-hidato">
-              <svg viewBox="0 0 340 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="live-preview-svg" aria-hidden="true">
-                <rect width="340" height="120" fill="#f6f0df"/>
-                <path d="M20 25h300M20 50h300M20 75h300M20 100h300" stroke="#ebe2cb" stroke-width="1"/>
-                <path d="M50 60 L95 38 L140 60 L185 38 L230 60 L275 38" stroke="#88651f" stroke-width="2" stroke-dasharray="4 3"/>
-                <g transform="translate(50, 60)">
-                  <circle r="15" fill="#88651f"/>
-                  <text y="4" text-anchor="middle" font-family="'DM Mono', monospace" font-size="11" font-weight="700" fill="#fff">01</text>
-                </g>
-                <g transform="translate(95, 38)">
-                  <circle r="13" fill="#fffdf5" stroke="#d5c8a9" stroke-width="1.5"/>
-                  <text y="4" text-anchor="middle" font-family="'DM Mono', monospace" font-size="10" font-weight="600" fill="#423e33">02</text>
-                </g>
-                <g transform="translate(140, 60)">
-                  <circle r="13" fill="#fffdf5" stroke="#d5c8a9" stroke-width="1.5"/>
-                  <text y="4" text-anchor="middle" font-family="'DM Mono', monospace" font-size="10" font-weight="600" fill="#423e33">03</text>
-                </g>
-                <g transform="translate(185, 38)">
-                  <circle r="13" fill="#edd995" stroke="#88651f" stroke-width="1.5"/>
-                  <text y="4" text-anchor="middle" font-family="'DM Mono', monospace" font-size="10" font-weight="700" fill="#423e33">04</text>
-                </g>
-                <g transform="translate(230, 60)">
-                  <circle r="13" fill="#fffdf5" stroke="#d5c8a9" stroke-width="1.5"/>
-                  <text y="4" text-anchor="middle" font-family="'DM Mono', monospace" font-size="10" font-weight="600" fill="#423e33">05</text>
-                </g>
-                <g transform="translate(275, 38)">
-                  <circle r="13" fill="#fffdf5" stroke="#88651f" stroke-width="1.8" stroke-dasharray="3 2"/>
-                  <text y="4" text-anchor="middle" font-family="'DM Mono', monospace" font-size="11" font-weight="700" fill="#88651f">?</text>
-                </g>
-                <g transform="translate(95, 88)">
-                  <circle r="11" fill="#ede5d2" stroke="#d8ceb6" stroke-width="1"/>
-                  <text y="3" text-anchor="middle" font-family="'DM Mono', monospace" font-size="8" fill="#8d8572">12</text>
-                </g>
-                <g transform="translate(140, 92)">
-                  <circle r="11" fill="#ede5d2" stroke="#d8ceb6" stroke-width="1"/>
-                  <text y="3" text-anchor="middle" font-family="'DM Mono', monospace" font-size="8" fill="#8d8572">11</text>
-                </g>
-                <g transform="translate(185, 88)">
-                  <circle r="11" fill="#ede5d2" stroke="#d8ceb6" stroke-width="1"/>
-                  <text y="3" text-anchor="middle" font-family="'DM Mono', monospace" font-size="8" fill="#8d8572">10</text>
-                </g>
-                <g transform="translate(115, 102)">
-                  <rect width="110" height="15" rx="7.5" fill="#fffdf5" stroke="#d5c8a9" stroke-width="1"/>
-                  <text x="55" y="10" text-anchor="middle" font-family="'DM Mono', monospace" font-size="8" fill="#706b5e">LOGIC PUZZLE</text>
-                </g>
-              </svg>
-            </div>
-            <div class="live-card-body">
-              <span class="live-project-label" data-ca="Lògica · Java / CheerpJ" data-en="Logic Puzzle · Java / CheerpJ">Lògica · Java / CheerpJ</span>
-              <h3>Hidato</h3>
-              <p data-ca="Simulador interactiu del trencaclosques de lògica matemàtica, executant l'aplicació Java original al navegador mitjançant CheerpJ." data-en="An interactive math logic puzzle simulator, running the original Java application directly in the browser using CheerpJ.">Simulador interactiu del trencaclosques de lògica matemàtica, executant l'aplicació Java original al navegador mitjançant CheerpJ.</p>
-              <div class="live-card-tags">
-                <span class="live-tag" data-ca="🧩 Resolució interactiva" data-en="🧩 Interactive solver">🧩 Resolució interactiva</span>
-                <span class="live-tag" data-ca="☕ Java al navegador" data-en="☕ In-browser Java">☕ Java al navegador</span>
-              </div>
-              <div class="live-project-links">
-                <a class="live-project-button" href="https://hectorgutierrezz.github.io/Hidato/" target="_blank" rel="noreferrer">
-                  <span data-ca="Resoldre puzle" data-en="Solve puzzle">Resoldre puzle</span>
-                  <span class="btn-arrow" aria-hidden="true">↗</span>
-                </a>
-                <a class="live-project-repository" href="https://github.com/hectorgutierrezz/Hidato" target="_blank" rel="noreferrer">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" /></svg>
-                  <span data-ca="Codi font" data-en="Source code">Codi font</span>
-                </a>
+          <aside class="hero-card" aria-labelledby="glance-title">
+            <div class="hero-card-head">
+              <span class="hero-card-avatar" aria-hidden="true">HG</span>
+              <div>
+                <p class="hero-card-title" id="glance-title" data-ca="En resum" data-en="At a glance">En resum</p>
+                <p class="hero-card-sub"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Barcelona</p>
               </div>
             </div>
-          </article>
-
-          <article class="live-project-card">
-            <div class="live-card-browser">
-              <div class="browser-dots" aria-hidden="true">
-                <span class="dot-red"></span>
-                <span class="dot-yellow"></span>
-                <span class="dot-green"></span>
+            <dl class="facts">
+              <div>
+                <dt data-ca="Actualment" data-en="Currently">Actualment</dt>
+                <dd data-ca="Becari a la Facultat de Matemàtiques i Estadística (UPC)" data-en="Intern at the Faculty of Mathematics and Statistics (UPC)">Becari a la Facultat de Matemàtiques i Estadística (UPC)</dd>
               </div>
-              <div class="browser-url">hectorgutierrezz.github.io/Album-Excel-Reader</div>
-              <div class="live-status-pill"><span class="live-pulse-dot"></span>LIVE</div>
-            </div>
-            <div class="live-card-preview live-preview-album">
-              <svg viewBox="0 0 340 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="live-preview-svg" aria-hidden="true">
-                <rect width="340" height="120" fill="#22201b"/>
-                <path d="M0 30h340M0 60h340M0 90h340" stroke="#2c2a23" stroke-width="1"/>
-                <g transform="translate(64, 60)">
-                  <circle r="42" fill="#141310" stroke="#333027" stroke-width="2"/>
-                  <circle r="34" fill="none" stroke="#26231c" stroke-width="1.5"/>
-                  <circle r="26" fill="none" stroke="#26231c" stroke-width="1.5"/>
-                  <circle r="18" fill="none" stroke="#26231c" stroke-width="1.5"/>
-                  <circle r="14" fill="#edd995" stroke="#88651f" stroke-width="1"/>
-                  <circle r="3" fill="#141310"/>
-                  <text y="-4" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="5" font-weight="700" fill="#4a3e20">LP</text>
-                </g>
-                <g transform="translate(126, 26)">
-                  <rect x="0" y="14" width="3" height="16" rx="1.5" fill="#edd995"/>
-                  <rect x="6" y="6" width="3" height="24" rx="1.5" fill="#e6cd83"/>
-                  <rect x="12" y="10" width="3" height="20" rx="1.5" fill="#88651f"/>
-                  <rect x="18" y="2" width="3" height="28" rx="1.5" fill="#edd995"/>
-                  <rect x="24" y="8" width="3" height="22" rx="1.5" fill="#e6cd83"/>
-                  <rect x="30" y="14" width="3" height="16" rx="1.5" fill="#88651f"/>
-                  <text x="42" y="20" font-family="'DM Mono', monospace" font-size="9" fill="#edd995">NOW PLAYING</text>
-                </g>
-                <g transform="translate(126, 56)">
-                  <rect width="194" height="22" rx="4" fill="#1b1915" stroke="#3a362d" stroke-width="1"/>
-                  <circle cx="10" cy="11" r="3" fill="#e5b74c"/>
-                  <text x="20" y="14" font-family="'DM Sans', sans-serif" font-size="9" font-weight="600" fill="#fffdf5">Random Access Memories</text>
-                  <text x="160" y="14" font-family="'DM Mono', monospace" font-size="8" fill="#8d8572">2013</text>
-                  <rect y="26" width="194" height="22" rx="4" fill="#171512" stroke="#2e2b24" stroke-width="1"/>
-                  <circle cx="10" cy="37" r="3" fill="#88651f"/>
-                  <text x="20" y="40" font-family="'DM Sans', sans-serif" font-size="9" font-weight="500" fill="#cbc4b5">The Dark Side of the Moon</text>
-                  <text x="160" y="40" font-family="'DM Mono', monospace" font-size="8" fill="#8d8572">1973</text>
-                </g>
-              </svg>
-            </div>
-            <div class="live-card-body">
-              <span class="live-project-label" data-ca="Eina web · JS, Excel & Dades" data-en="Web Tool · JS, Excel & Data">Eina web · JS, Excel & Dades</span>
-              <h3>Album Excel Reader</h3>
-              <p data-ca="Eina web per explorar, cercar per artista o gènere i filtrar col·leccions d'àlbums en temps real a partir d'un full de càlcul d'Excel." data-en="A web tool to explore, search by artist or genre, and filter album collections in real time from a custom Excel spreadsheet.">Eina web per explorar, cercar per artista o gènere i filtrar col·leccions d'àlbums en temps real a partir d'un full de càlcul d'Excel.</p>
-              <div class="live-card-tags">
-                <span class="live-tag" data-ca="🎵 Explorador musical" data-en="🎵 Music browser">🎵 Explorador musical</span>
-                <span class="live-tag" data-ca="📊 Filtres en temps real" data-en="📊 Real-time filters">📊 Filtres en temps real</span>
+              <div>
+                <dt data-ca="Formació" data-en="Education">Formació</dt>
+                <dd data-ca="Grau en Enginyeria Informàtica, UPC · 2023 – actualitat" data-en="BSc in Computer Engineering, UPC · 2023 – present">Grau en Enginyeria Informàtica, UPC · 2023 – actualitat</dd>
               </div>
-              <div class="live-project-links">
-                <a class="live-project-button" href="https://hectorgutierrezz.github.io/Album-Excel-Reader/" target="_blank" rel="noreferrer">
-                  <span data-ca="Obrir l'eina" data-en="Open tool">Obrir l'eina</span>
-                  <span class="btn-arrow" aria-hidden="true">↗</span>
-                </a>
-                <a class="live-project-repository" href="https://github.com/hectorgutierrezz/Album-Excel-Reader" target="_blank" rel="noreferrer">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" /></svg>
-                  <span data-ca="Codi font" data-en="Source code">Codi font</span>
-                </a>
+              <div>
+                <dt data-ca="Focus" data-en="Focus">Focus</dt>
+                <dd data-ca="Back-end, APIs REST i serveis en temps real" data-en="Back-end, REST APIs and real-time services">Back-end, APIs REST i serveis en temps real</dd>
               </div>
-            </div>
-          </article>
+              <div>
+                <dt>Stack</dt>
+                <dd>Node.js · Express · MongoDB · Docker · Java · C++</dd>
+              </div>
+              <div>
+                <dt data-ca="Idiomes" data-en="Languages">Idiomes</dt>
+                <dd data-ca="Català i castellà (natius), anglès (fluid)" data-en="Catalan and Spanish (native), English (fluent)">Català i castellà (natius), anglès (fluid)</dd>
+              </div>
+            </dl>
+          </aside>
         </div>
-      </section>
 
-      <section class="skills section-shell section-block" id="skills">
-        <div class="section-heading">
-          <p class="eyebrow"><span class="section-index">05</span><span data-ca="Eines i llengües" data-en="Tools & languages">Eines i llengües</span></p>
-          <h2 data-ca="El meu kit<br>d'eines." data-en="My toolkit.">El meu kit<br>d'eines.</h2>
-        </div>
-        <div class="skills-content">
-          <div class="skill-group">
-            <h3 data-ca="Llenguatges" data-en="Programming languages">Llenguatges</h3>
-            <ul class="tag-list">
-              <li>C</li><li>C++</li><li>Python</li><li>R</li><li>Java</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>PHP</li><li>Node.js</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h3 data-ca="Bases de dades" data-en="Databases">Bases de dades</h3>
-            <ul class="tag-list"><li>MySQL</li><li>PostgreSQL</li><li>NoSQL</li><li>DBeaver</li></ul>
-          </div>
-          <div class="skill-group">
-            <h3 data-ca="Col·laboració" data-en="Collaboration">Col·laboració</h3>
-            <ul class="tag-list"><li>Git</li><li>GitHub</li><li>Trello</li><li>Slack</li></ul>
-          </div>
-          <div class="skill-group">
-            <h3 data-ca="Idiomes" data-en="Languages">Idiomes</h3>
-            <ul class="language-list">
-              <li><span data-ca="Català" data-en="Catalan">Català</span><span data-ca="Natiu" data-en="Native">Natiu</span></li>
-              <li><span data-ca="Castellà" data-en="Spanish">Castellà</span><span data-ca="Natiu" data-en="Native">Natiu</span></li>
-              <li><span data-ca="Anglès" data-en="English">Anglès</span><span data-ca="Fluid" data-en="Fluent">Fluid</span></li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="events section-shell section-block">
-        <div class="events-card">
-          <div>
-            <p class="eyebrow"><span class="section-index">06</span><span data-ca="Fora de l'aula" data-en="Beyond the classroom">Fora de l'aula</span></p>
-            <h2 data-ca="Aprendre fent." data-en="Learning by doing.">Aprendre fent.</h2>
-          </div>
-          <ul class="event-list">
-            <li><span data-ca="HackNights UPC" data-en="HackNights UPC">HackNights UPC</span><span>2023</span></li>
-            <li><span data-ca="GameJam Barcelona" data-en="GameJam Barcelona">GameJam Barcelona</span><span>2026</span></li>
+        <div class="container">
+          <ul class="metrics" role="list">
+            <li>
+              <strong data-gh="total">536</strong>
+              <span data-ca="contribucions a GitHub l'últim any" data-en="GitHub contributions in the last year">contribucions a GitHub l'últim any</span>
+            </li>
+            <li>
+              <strong>56</strong>
+              <span data-ca="pull requests fusionades a Caliu" data-en="pull requests merged into Caliu">pull requests fusionades a Caliu</span>
+            </li>
+            <li>
+              <strong>5</strong>
+              <span data-ca="projectes desplegats que pots provar" data-en="deployed projects you can try">projectes desplegats que pots provar</span>
+            </li>
+            <li>
+              <strong>3</strong>
+              <span data-ca="idiomes de treball" data-en="working languages">idiomes de treball</span>
+            </li>
           </ul>
         </div>
       </section>
 
+      <!-- Profile -->
+      <section class="section" id="about">
+        <div class="container about-grid">
+          <header class="section-header">
+            <p class="eyebrow"><span>01</span><span data-ca="Perfil" data-en="Profile">Perfil</span></p>
+            <h2 data-ca="M'agrada entendre els sistemes i fer que funcionin bé." data-en="I like understanding systems and making them work well.">M'agrada entendre els sistemes i fer que funcionin bé.</h2>
+          </header>
+          <div class="about-copy">
+            <p data-ca="Estudio Enginyeria Informàtica a la Universitat Politècnica de Catalunya, amb menció en Enginyeria del Software. Em centro en el desenvolupament back-end: modelar dades, dissenyar APIs clares i escriure codi que tot l'equip pugui mantenir." data-en="I study Computer Engineering at the Polytechnic University of Catalonia (UPC), specialising in Software Engineering. My focus is back-end development: modelling data, designing clear APIs and writing code the whole team can maintain.">Estudio Enginyeria Informàtica a la Universitat Politècnica de Catalunya, amb menció en Enginyeria del Software. Em centro en el desenvolupament back-end: modelar dades, dissenyar APIs clares i escriure codi que tot l'equip pugui mantenir.</p>
+            <p data-ca="He treballat en entorns molt diferents, del suport informàtic a la universitat a la logística i l'administració local. D'aquestes feines m'emporto la capacitat d'adaptar-me ràpid, organitzar-me i comunicar-me bé amb persones de perfils diversos." data-en="I've worked in very different settings, from IT support at the university to logistics and local government. Those jobs taught me to adapt quickly, stay organised and communicate well with people from all kinds of backgrounds.">He treballat en entorns molt diferents, del suport informàtic a la universitat a la logística i l'administració local. D'aquestes feines m'emporto la capacitat d'adaptar-me ràpid, organitzar-me i comunicar-me bé amb persones de perfils diversos.</p>
+          </div>
+        </div>
+        <div class="container">
+          <ul class="strengths" role="list">
+            <li class="strength">
+              <span class="strength-index">/01</span>
+              <h3 data-ca="APIs i back-end" data-en="APIs &amp; back-end">APIs i back-end</h3>
+              <p data-ca="APIs REST amb Node.js i Express, MongoDB, autenticació amb JWT, WebSockets i documentació OpenAPI." data-en="REST APIs with Node.js and Express, MongoDB, JWT authentication, WebSockets and OpenAPI documentation.">APIs REST amb Node.js i Express, MongoDB, autenticació amb JWT, WebSockets i documentació OpenAPI.</p>
+            </li>
+            <li class="strength">
+              <span class="strength-index">/02</span>
+              <h3 data-ca="Treball en equip" data-en="Teamwork">Treball en equip</h3>
+              <p data-ca="Sprints Scrum, revisió de codi entre companys i integració contínua amb GitHub Actions i SonarCloud." data-en="Scrum sprints, peer code review and continuous integration with GitHub Actions and SonarCloud.">Sprints Scrum, revisió de codi entre companys i integració contínua amb GitHub Actions i SonarCloud.</p>
+            </li>
+            <li class="strength">
+              <span class="strength-index">/03</span>
+              <h3 data-ca="Fins a producció" data-en="All the way to production">Fins a producció</h3>
+              <p data-ca="Contenidors Docker, desplegaments a Render i GitHub Pages, i versions web amb WebAssembly i WebGL." data-en="Docker containers, deployments on Render and GitHub Pages, and web builds with WebAssembly and WebGL.">Contenidors Docker, desplegaments a Render i GitHub Pages, i versions web amb WebAssembly i WebGL.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Experience & education -->
+      <section class="section section-alt" id="experience">
+        <div class="container">
+          <header class="section-header">
+            <p class="eyebrow"><span>02</span><span data-ca="Trajectòria" data-en="Background">Trajectòria</span></p>
+            <h2 data-ca="Experiència i formació" data-en="Experience &amp; education">Experiència i formació</h2>
+          </header>
+          <div class="experience-grid">
+            <div>
+              <h3 class="column-title" data-ca="Experiència professional" data-en="Work experience">Experiència professional</h3>
+              <ol class="timeline" role="list">
+                <li class="role">
+                  <div class="role-head">
+                    <div>
+                      <h4 data-ca="Becari" data-en="Intern">Becari</h4>
+                      <p class="role-org" data-ca="Facultat de Matemàtiques i Estadística · UPC" data-en="Faculty of Mathematics and Statistics · UPC">Facultat de Matemàtiques i Estadística · UPC</p>
+                    </div>
+                    <div class="role-meta">
+                      <span class="pill pill-accent" data-ca="Actual" data-en="Current">Actual</span>
+                      <span data-ca="Abr. 2026 — actualitat" data-en="Apr 2026 — present">Abr. 2026 — actualitat</span>
+                      <span>Barcelona</span>
+                    </div>
+                  </div>
+                  <ul class="role-points">
+                    <li data-ca="Desenvolupament i manteniment de serveis web de la facultat." data-en="Developing and maintaining the faculty's web services.">Desenvolupament i manteniment de serveis web de la facultat.</li>
+                    <li data-ca="Actualització del tauler de notícies i activitats." data-en="Keeping the news and events board up to date.">Actualització del tauler de notícies i activitats.</li>
+                    <li data-ca="Suport informàtic a estudiants i professorat." data-en="IT support for students and teaching staff.">Suport informàtic a estudiants i professorat.</li>
+                  </ul>
+                </li>
+                <li class="role">
+                  <div class="role-head">
+                    <div>
+                      <h4 data-ca="Logística i transport" data-en="Logistics &amp; transport">Logística i transport</h4>
+                      <p class="role-org">BGRUP</p>
+                    </div>
+                    <div class="role-meta">
+                      <span data-ca="Juny — set. 2025" data-en="Jun — Sep 2025">Juny — set. 2025</span>
+                      <span>Tàrrega</span>
+                    </div>
+                  </div>
+                  <ul class="role-points">
+                    <li data-ca="Gestió de comandes i enviaments." data-en="Managed orders and shipments.">Gestió de comandes i enviaments.</li>
+                    <li data-ca="Planificació de rutes de repartiment." data-en="Planned delivery routes.">Planificació de rutes de repartiment.</li>
+                    <li data-ca="Coordinació d'horaris i de la feina en equip." data-en="Coordinated schedules and teamwork.">Coordinació d'horaris i de la feina en equip.</li>
+                  </ul>
+                </li>
+                <li class="role">
+                  <div class="role-head">
+                    <div>
+                      <h4 data-ca="Secretari" data-en="Secretary">Secretari</h4>
+                      <p class="role-org" data-ca="Ajuntament de Barbens" data-en="Barbens Town Council">Ajuntament de Barbens</p>
+                    </div>
+                    <div class="role-meta">
+                      <span data-ca="Juny 2022 — gen. 2023" data-en="Jun 2022 — Jan 2023">Juny 2022 — gen. 2023</span>
+                      <span>Barbens</span>
+                    </div>
+                  </div>
+                  <ul class="role-points">
+                    <li data-ca="Administració econòmica." data-en="Financial administration.">Administració econòmica.</li>
+                    <li data-ca="Gestió d'informació i comunicacions internes." data-en="Information management and internal communications.">Gestió d'informació i comunicacions internes.</li>
+                    <li data-ca="Atenció a l'usuari." data-en="User support.">Atenció a l'usuari.</li>
+                  </ul>
+                </li>
+              </ol>
+            </div>
+
+            <div class="side-column">
+              <h3 class="column-title" data-ca="Formació" data-en="Education">Formació</h3>
+              <ul class="edu-list" role="list">
+                <li class="edu">
+                  <p class="edu-dates" data-ca="2023 — actualitat" data-en="2023 — present">2023 — actualitat</p>
+                  <h4 data-ca="Grau en Enginyeria Informàtica" data-en="BSc in Computer Engineering">Grau en Enginyeria Informàtica</h4>
+                  <p class="edu-org" data-ca="Universitat Politècnica de Catalunya · FIB" data-en="Polytechnic University of Catalonia · FIB">Universitat Politècnica de Catalunya · FIB</p>
+                  <p data-ca="Menció en Enginyeria del Software." data-en="Major in Software Engineering.">Menció en Enginyeria del Software.</p>
+                </li>
+                <li class="edu">
+                  <p class="edu-dates">2021 — 2023</p>
+                  <h4 data-ca="Batxillerat" data-en="High school (Batxillerat)">Batxillerat</h4>
+                  <p class="edu-org">IES Lo Pla d'Urgell · Bellpuig</p>
+                  <p data-ca="Nota mitjana: 9,1." data-en="Final grade: 9.1 / 10.">Nota mitjana: 9,1.</p>
+                </li>
+              </ul>
+
+              <h3 class="column-title" data-ca="Activitats" data-en="Activities">Activitats</h3>
+              <ul class="activity-list" role="list">
+                <li><span>GameJam Barcelona</span><span class="mono">2026</span></li>
+                <li><span>HackNights UPC</span><span class="mono">2023</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section" id="projects">
+        <div class="container">
+          <header class="section-header section-header-split">
+            <div>
+              <p class="eyebrow"><span>03</span><span data-ca="Projectes" data-en="Projects">Projectes</span></p>
+              <h2 data-ca="Projectes que pots provar ara mateix" data-en="Projects you can try right now">Projectes que pots provar ara mateix</h2>
+            </div>
+            <p class="section-intro" data-ca="Tots estan desplegats i s'obren directament al navegador, sense instal·lar res. Cada un enllaça també al seu codi font." data-en="They're all deployed and open straight in the browser, no installation needed. Each one also links to its source code.">Tots estan desplegats i s'obren directament al navegador, sense instal·lar res. Cada un enllaça també al seu codi font.</p>
+          </header>
+
+          <article class="featured" aria-labelledby="caliu-title">
+            <div class="featured-body">
+              <div class="featured-tags">
+                <span class="pill pill-accent" data-ca="Projecte destacat" data-en="Featured project">Projecte destacat</span>
+                <span class="pill" data-ca="Equip de 6 · PES, FIB-UPC" data-en="Team of 6 · PES, FIB-UPC">Equip de 6 · PES, FIB-UPC</span>
+              </div>
+              <h3 id="caliu-title">Caliu</h3>
+              <p class="featured-lead" data-ca="Aplicació mòbil i web per descobrir l'agenda cultural de Catalunya: mapa d'esdeveniments, cerca amb filtres, recomanacions, xat per a cada esdeveniment i check-in amb geolocalització." data-en="Mobile and web app for discovering cultural events across Catalonia: event map, filtered search, recommendations, per-event chat rooms and location-verified check-ins.">Aplicació mòbil i web per descobrir l'agenda cultural de Catalunya: mapa d'esdeveniments, cerca amb filtres, recomanacions, xat per a cada esdeveniment i check-in amb geolocalització.</p>
+
+              <div class="featured-role">
+                <p class="featured-role-title" data-ca="El meu paper" data-en="My role">El meu paper</p>
+                <p data-ca="Desenvolupador back-end principal: soc qui més ha contribuït al repositori de l'API, i també he implementat funcionalitats a l'app Flutter." data-en="Lead back-end developer: I'm the top contributor to the API repository, and I've also built features in the Flutter app.">Desenvolupador back-end principal: soc qui més ha contribuït al repositori de l'API, i també he implementat funcionalitats a l'app Flutter.</p>
+              </div>
+
+              <ul class="featured-points">
+                <li data-ca="API REST amb Node.js, Express i MongoDB: esdeveniments, cerca geogràfica, usuaris, favorits i check-in amb validació de distància." data-en="REST API with Node.js, Express and MongoDB: events, geo search, users, favourites and distance-validated check-ins.">API REST amb Node.js, Express i MongoDB: esdeveniments, cerca geogràfica, usuaris, favorits i check-in amb validació de distància.</li>
+                <li data-ca="Xat en temps real amb WebSockets i JWT, i notificacions push i recordatoris amb Firebase Cloud Messaging." data-en="Real-time chat over WebSockets with JWT auth, plus push notifications and reminders via Firebase Cloud Messaging.">Xat en temps real amb WebSockets i JWT, i notificacions push i recordatoris amb Firebase Cloud Messaging.</li>
+                <li data-ca="Assistent conversacional amb l'API de Gemini que recomana esdeveniments i itineraris." data-en="Conversational assistant on the Gemini API that recommends events and itineraries.">Assistent conversacional amb l'API de Gemini que recomana esdeveniments i itineraris.</li>
+                <li data-ca="Ingesta de dades obertes de l'agenda cultural, Docker, CI amb GitHub Actions i SonarCloud, i desplegament a Render." data-en="Open-data ingestion of the cultural agenda, Docker, CI with GitHub Actions and SonarCloud, and deployment on Render.">Ingesta de dades obertes de l'agenda cultural, Docker, CI amb GitHub Actions i SonarCloud, i desplegament a Render.</li>
+              </ul>
+
+              <ul class="featured-stats" role="list">
+                <li><strong>164</strong><span data-ca="commits a l'API" data-en="commits to the API">commits a l'API</span></li>
+                <li><strong>56</strong><span data-ca="PRs fusionades" data-en="merged PRs">PRs fusionades</span></li>
+                <li><strong>#1</strong><span data-ca="contribuïdor del back-end" data-en="back-end contributor">contribuïdor del back-end</span></li>
+              </ul>
+
+              <ul class="chips" role="list" aria-label="Tecnologies" data-ca-aria="Tecnologies" data-en-aria="Technologies">
+                <li>Node.js</li><li>Express</li><li>MongoDB</li><li>WebSockets</li><li>Firebase</li><li>Gemini API</li><li>Docker</li><li>Flutter</li>
+              </ul>
+
+              <div class="project-actions">
+                <a class="button button-primary" href="https://pes2627q1-11-gei-upc.github.io/Caliu-FrontEnd/" target="_blank" rel="noreferrer">
+                  <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>
+                  <span data-ca="Obrir l'app web" data-en="Open web app">Obrir l'app web</span>
+                </a>
+                <a class="button button-secondary" href="https://caliu-api.onrender.com/api-docs/" target="_blank" rel="noreferrer">
+                  <svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>
+                  <span data-ca="Documentació de l'API" data-en="API docs">Documentació de l'API</span>
+                </a>
+                <a class="button button-ghost" href="https://github.com/pes2627q1-11-gei-upc/Caliu-Backend" target="_blank" rel="noreferrer">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                  <span data-ca="Codi de l'API" data-en="API code">Codi de l'API</span>
+                </a>
+                <a class="button button-ghost" href="https://github.com/pes2627q1-11-gei-upc/Caliu-FrontEnd" target="_blank" rel="noreferrer">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                  <span data-ca="Codi de l'app" data-en="App code">Codi de l'app</span>
+                </a>
+              </div>
+              <p class="project-note">
+                <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
+                <span data-ca="L'API funciona en un pla gratuït: si fa estona que ningú l'usa, la primera càrrega pot trigar fins a un minut." data-en="The API runs on a free tier: if nobody has used it for a while, the first load can take up to a minute.">L'API funciona en un pla gratuït: si fa estona que ningú l'usa, la primera càrrega pot trigar fins a un minut.</span>
+              </p>
+            </div>
+            <div class="featured-visual" aria-hidden="true">
+              <figure class="phone phone-back">
+                <img src="./assets/projects/caliu-home.webp" width="500" height="774" alt="" loading="lazy" decoding="async">
+              </figure>
+              <figure class="phone phone-front">
+                <img src="./assets/projects/caliu-map.webp" width="500" height="774" alt="" loading="lazy" decoding="async">
+              </figure>
+            </div>
+          </article>
+
+          <div class="project-grid">
+            <article class="project-card">
+              <a class="project-media" href="https://hectorgutierrezz.github.io/nova-squadron/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true">
+                <img src="./assets/projects/nova-squadron.webp" width="1200" height="653" alt="" loading="lazy" decoding="async">
+                <span class="media-badge"><span class="status-dot" aria-hidden="true"></span>WebGL</span>
+              </a>
+              <div class="project-body">
+                <p class="project-type" data-ca="Joc 3D · Unity" data-en="3D game · Unity">Joc 3D · Unity</p>
+                <h3>Nova Squadron</h3>
+                <p data-ca="Rail shooter 3D fet amb Unity 6 per a l'assignatura de Videojocs de la FIB, en parella. Té checkpoints, un boss final, bombes i barrel roll, i es juga al navegador amb WebGL." data-en="3D rail shooter built in Unity 6 for the FIB Video Games course as a pair project. It has checkpoints, a final boss, bombs and barrel rolls, and runs in the browser with WebGL.">Rail shooter 3D fet amb Unity 6 per a l'assignatura de Videojocs de la FIB, en parella. Té checkpoints, un boss final, bombes i barrel roll, i es juga al navegador amb WebGL.</p>
+                <ul class="chips" role="list"><li>Unity 6</li><li>C#</li><li>URP</li><li>WebGL</li></ul>
+                <div class="project-footer">
+                  <div class="project-actions">
+                    <a class="button button-primary button-small" href="https://hectorgutierrezz.github.io/nova-squadron/" target="_blank" rel="noreferrer">
+                      <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>
+                      <span data-ca="Jugar" data-en="Play">Jugar</span>
+                    </a>
+                    <a class="button button-ghost button-small" href="https://github.com/hectorgutierrezz/nova-squadron" target="_blank" rel="noreferrer">
+                      <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>
+                      <span data-ca="Codi" data-en="Code">Codi</span>
+                    </a>
+                  </div>
+                  <span class="project-hint"><svg class="icon" aria-hidden="true"><use href="#i-keyboard"/></svg><span data-ca="Teclat i ratolí" data-en="Keyboard &amp; mouse">Teclat i ratolí</span></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a class="project-media media-bottom" href="https://hectorgutierrezz.github.io/Bomberman/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true">
+                <img src="./assets/projects/bomberman.webp" width="960" height="656" alt="" loading="lazy" decoding="async">
+                <span class="media-badge"><span class="status-dot" aria-hidden="true"></span>WebAssembly</span>
+              </a>
+              <div class="project-body">
+                <p class="project-type" data-ca="Joc 2D · C++" data-en="2D game · C++">Joc 2D · C++</p>
+                <h3>Bomberman</h3>
+                <p data-ca="Joc de plataformes en C++ i OpenGL inspirat en Pocket Bomberman: cinc nivells, enemics, power-ups i un cap final, amb proves automatitzades. Es compila a WebAssembly i es publica sol amb GitHub Actions." data-en="Platformer in C++ and OpenGL inspired by Pocket Bomberman: five levels, enemies, power-ups and a final boss, with automated tests. It compiles to WebAssembly and deploys itself with GitHub Actions.">Joc de plataformes en C++ i OpenGL inspirat en Pocket Bomberman: cinc nivells, enemics, power-ups i un cap final, amb proves automatitzades. Es compila a WebAssembly i es publica sol amb GitHub Actions.</p>
+                <ul class="chips" role="list"><li>C++</li><li>OpenGL</li><li>WebAssembly</li><li>GitHub Actions</li></ul>
+                <div class="project-footer">
+                  <div class="project-actions">
+                    <a class="button button-primary button-small" href="https://hectorgutierrezz.github.io/Bomberman/" target="_blank" rel="noreferrer">
+                      <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>
+                      <span data-ca="Jugar" data-en="Play">Jugar</span>
+                    </a>
+                    <a class="button button-ghost button-small" href="https://github.com/hectorgutierrezz/Bomberman" target="_blank" rel="noreferrer">
+                      <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>
+                      <span data-ca="Codi" data-en="Code">Codi</span>
+                    </a>
+                  </div>
+                  <span class="project-hint"><svg class="icon" aria-hidden="true"><use href="#i-keyboard"/></svg><span data-ca="Teclat" data-en="Keyboard">Teclat</span></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a class="project-media media-illustration" href="https://hectorgutierrezz.github.io/Hidato/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true">
+                <svg class="hidato-art" viewBox="0 0 1200 750" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <pattern id="hidato-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" class="hd-dot"/></pattern>
+                  </defs>
+                  <rect width="1200" height="750" class="hd-bg"/>
+                  <rect width="1200" height="750" fill="url(#hidato-dots)"/>
+                  <g class="hd-board">
+                    <rect x="228" y="123" width="744" height="504" rx="22" class="hd-frame"/>
+                    <g class="hd-cells">
+                      <rect x="244" y="139" width="112" height="112" rx="14" class="hd-cell hd-given"/>
+                      <rect x="364" y="139" width="112" height="112" rx="14" class="hd-cell hd-filled"/>
+                      <rect x="484" y="139" width="112" height="112" rx="14" class="hd-cell hd-given"/>
+                      <rect x="604" y="139" width="112" height="112" rx="14" class="hd-cell hd-target"/>
+                      <rect x="724" y="139" width="112" height="112" rx="14" class="hd-cell"/>
+                      <rect x="844" y="139" width="112" height="112" rx="14" class="hd-cell hd-given"/>
+                      <rect x="244" y="259" width="112" height="112" rx="14" class="hd-cell hd-filled"/>
+                      <rect x="364" y="259" width="112" height="112" rx="14" class="hd-cell hd-filled"/>
+                      <rect x="484" y="259" width="112" height="112" rx="14" class="hd-cell hd-filled hd-current"/>
+                      <rect x="604" y="259" width="112" height="112" rx="14" class="hd-cell"/>
+                      <rect x="724" y="259" width="112" height="112" rx="14" class="hd-cell"/>
+                      <rect x="844" y="259" width="112" height="112" rx="14" class="hd-cell"/>
+                      <rect x="244" y="379" width="112" height="112" rx="14" class="hd-cell hd-filled"/>
+                      <rect x="364" y="379" width="112" height="112" rx="14" class="hd-cell hd-filled"/>
+                      <rect x="484" y="379" width="112" height="112" rx="14" class="hd-cell hd-given"/>
+                      <rect x="604" y="379" width="112" height="112" rx="14" class="hd-cell hd-filled"/>
+                      <rect x="724" y="379" width="112" height="112" rx="14" class="hd-cell"/>
+                      <rect x="844" y="379" width="112" height="112" rx="14" class="hd-cell hd-given"/>
+                      <rect x="244" y="499" width="112" height="112" rx="14" class="hd-cell hd-given"/>
+                      <rect x="364" y="499" width="112" height="112" rx="14" class="hd-cell hd-filled"/>
+                      <rect x="484" y="499" width="112" height="112" rx="14" class="hd-cell hd-filled"/>
+                      <rect x="604" y="499" width="112" height="112" rx="14" class="hd-cell hd-filled"/>
+                      <rect x="724" y="499" width="112" height="112" rx="14" class="hd-cell hd-given"/>
+                      <rect x="844" y="499" width="112" height="112" rx="14" class="hd-cell"/>
+                      <polyline points="300,195 300,315 420,195 420,315 300,435 300,555 420,555 420,435 540,435 540,555 660,555 660,435 540,315" class="hd-path"/>
+                      <text x="300" y="210" class="hd-num hd-num-given">1</text>
+                      <text x="420" y="210" class="hd-num">3</text>
+                      <text x="540" y="210" class="hd-num hd-num-given">14</text>
+                      <text x="660" y="210" class="hd-num hd-num-target">?</text>
+                      <text x="900" y="210" class="hd-num hd-num-given">19</text>
+                      <text x="300" y="330" class="hd-num">2</text>
+                      <text x="420" y="330" class="hd-num">4</text>
+                      <text x="540" y="330" class="hd-num">13</text>
+                      <text x="300" y="450" class="hd-num">5</text>
+                      <text x="420" y="450" class="hd-num">8</text>
+                      <text x="540" y="450" class="hd-num hd-num-given">9</text>
+                      <text x="660" y="450" class="hd-num">12</text>
+                      <text x="900" y="450" class="hd-num hd-num-given">22</text>
+                      <text x="300" y="570" class="hd-num hd-num-given">6</text>
+                      <text x="420" y="570" class="hd-num">7</text>
+                      <text x="540" y="570" class="hd-num">10</text>
+                      <text x="660" y="570" class="hd-num">11</text>
+                      <text x="780" y="570" class="hd-num hd-num-given">24</text>
+                    </g>
+                  </g>
+                </svg>
+                <span class="media-badge"><span class="status-dot" aria-hidden="true"></span>CheerpJ</span>
+              </a>
+              <div class="project-body">
+                <p class="project-type" data-ca="Trencaclosques · Java" data-en="Puzzle · Java">Trencaclosques · Java</p>
+                <h3>Hidato</h3>
+                <p data-ca="Joc de lògica numèrica desenvolupat en equip amb Java Swing. L'aplicació d'escriptori original funciona al navegador gràcies a CheerpJ i desa les partides a IndexedDB." data-en="Number-logic puzzle game built as a team project with Java Swing. The original desktop app runs in the browser through CheerpJ and saves games to IndexedDB.">Joc de lògica numèrica desenvolupat en equip amb Java Swing. L'aplicació d'escriptori original funciona al navegador gràcies a CheerpJ i desa les partides a IndexedDB.</p>
+                <ul class="chips" role="list"><li>Java</li><li>Swing</li><li>Gradle</li><li>CheerpJ</li></ul>
+                <div class="project-footer">
+                  <div class="project-actions">
+                    <a class="button button-primary button-small" href="https://hectorgutierrezz.github.io/Hidato/" target="_blank" rel="noreferrer">
+                      <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>
+                      <span data-ca="Jugar" data-en="Play">Jugar</span>
+                    </a>
+                    <a class="button button-ghost button-small" href="https://github.com/hectorgutierrezz/Hidato" target="_blank" rel="noreferrer">
+                      <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>
+                      <span data-ca="Codi" data-en="Code">Codi</span>
+                    </a>
+                  </div>
+                  <span class="project-hint"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span data-ca="Primera càrrega lenta" data-en="Slow first load">Primera càrrega lenta</span></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a class="project-media media-left" href="https://hectorgutierrezz.github.io/Album-Excel-Reader/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true">
+                <img src="./assets/projects/album-excel-reader.webp" width="1200" height="669" alt="" loading="lazy" decoding="async">
+                <span class="media-badge"><span class="status-dot" aria-hidden="true"></span>Web</span>
+              </a>
+              <div class="project-body">
+                <p class="project-type" data-ca="Eina web · JavaScript" data-en="Web tool · JavaScript">Eina web · JavaScript</p>
+                <h3>Album Excel Reader</h3>
+                <p data-ca="Explorador de la meva col·lecció de gairebé 600 àlbums, llegida d'un full d'Excel: filtres per artista, gènere, idioma, tipus i any." data-en="A browser for my collection of nearly 600 albums, read from an Excel sheet: filter by artist, genre, language, type and year.">Explorador de la meva col·lecció de gairebé 600 àlbums, llegida d'un full d'Excel: filtres per artista, gènere, idioma, tipus i any.</p>
+                <ul class="chips" role="list"><li>JavaScript</li><li>Excel</li><li>HTML</li><li>CSS</li></ul>
+                <div class="project-footer">
+                  <div class="project-actions">
+                    <a class="button button-primary button-small" href="https://hectorgutierrezz.github.io/Album-Excel-Reader/" target="_blank" rel="noreferrer">
+                      <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                      <span data-ca="Obrir" data-en="Open">Obrir</span>
+                    </a>
+                    <a class="button button-ghost button-small" href="https://github.com/hectorgutierrezz/Album-Excel-Reader" target="_blank" rel="noreferrer">
+                      <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>
+                      <span data-ca="Codi" data-en="Code">Codi</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- GitHub -->
+      <section class="section section-alt" id="github">
+        <div class="container">
+          <header class="section-header section-header-split">
+            <div>
+              <p class="eyebrow"><span>04</span><span>GitHub</span></p>
+              <h2 data-ca="Activitat a GitHub" data-en="GitHub activity">Activitat a GitHub</h2>
+            </div>
+            <p class="section-intro" data-ca="Dades públiques del meu perfil, incloent-hi la feina als repositoris de l'equip de Caliu. Els repositoris i l'activitat recent es carreguen en directe de l'API de GitHub." data-en="Public data from my profile, including my work in the Caliu team repositories. Repositories and recent activity load live from the GitHub API.">Dades públiques del meu perfil, incloent-hi la feina als repositoris de l'equip de Caliu. Els repositoris i l'activitat recent es carreguen en directe de l'API de GitHub.</p>
+          </header>
+
+          <div class="gh-profile">
+            <img class="gh-avatar" src="https://avatars.githubusercontent.com/u/83645758?s=160&amp;v=4" width="56" height="56" alt="" loading="lazy" decoding="async" data-gh-avatar>
+            <div class="gh-identity">
+              <p class="gh-name" data-gh-name>Hector Gutierrez</p>
+              <p class="gh-login">@hectorgutierrezz</p>
+            </div>
+            <ul class="gh-stats" role="list">
+              <li><strong data-gh="total">536</strong><span data-ca="contribucions" data-en="contributions">contribucions</span></li>
+              <li><strong data-gh="commits">351</strong><span>commits</span></li>
+              <li><strong data-gh="pullRequests">82</strong><span>pull requests</span></li>
+              <li><strong data-gh="reviews">95</strong><span data-ca="revisions de codi" data-en="code reviews">revisions de codi</span></li>
+            </ul>
+            <a class="button button-secondary button-small gh-follow" href="https://github.com/hectorgutierrezz" target="_blank" rel="noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <span data-ca="Veure perfil" data-en="View profile">Veure perfil</span>
+            </a>
+          </div>
+
+          <div class="panel heatmap-panel">
+            <div class="panel-head">
+              <h3 class="panel-title" id="heatmap-title" data-heatmap-title>536 contribucions l'últim any</h3>
+              <div class="heatmap-legend" aria-hidden="true">
+                <span data-ca="Menys" data-en="Less">Menys</span>
+                <i class="lvl-0"></i><i class="lvl-1"></i><i class="lvl-2"></i><i class="lvl-3"></i><i class="lvl-4"></i>
+                <span data-ca="Més" data-en="More">Més</span>
+              </div>
+            </div>
+            <div class="heatmap-scroll" data-heatmap-scroll>
+              <div class="heatmap" data-heatmap role="img" aria-labelledby="heatmap-title"></div>
+            </div>
+          </div>
+
+          <div class="gh-columns">
+            <div class="panel">
+              <div class="panel-head">
+                <h3 class="panel-title" data-ca="Repositoris públics" data-en="Public repositories">Repositoris públics</h3>
+                <a class="text-link" href="https://github.com/hectorgutierrezz?tab=repositories" target="_blank" rel="noreferrer">
+                  <span data-ca="Tots" data-en="All">Tots</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                </a>
+              </div>
+              <ul class="repo-list" role="list" data-repos></ul>
+            </div>
+            <div class="panel">
+              <div class="panel-head">
+                <h3 class="panel-title" data-ca="Activitat recent" data-en="Recent activity">Activitat recent</h3>
+                <span class="live-indicator" data-live-indicator hidden><span class="status-dot" aria-hidden="true"></span><span data-ca="En directe" data-en="Live">En directe</span></span>
+              </div>
+              <ol class="activity-feed" role="list" data-activity></ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section" id="skills">
+        <div class="container">
+          <header class="section-header">
+            <p class="eyebrow"><span>05</span><span data-ca="Habilitats" data-en="Skills">Habilitats</span></p>
+            <h2 data-ca="Tecnologies i eines" data-en="Technologies &amp; tools">Tecnologies i eines</h2>
+          </header>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3 data-ca="Llenguatges de programació" data-en="Programming languages">Llenguatges de programació</h3>
+              <ul class="chips" role="list"><li>JavaScript</li><li>Java</li><li>C++</li><li>C</li><li>Python</li><li>C#</li><li>Dart</li><li>SQL</li><li>PHP</li><li>R</li><li>HTML</li><li>CSS</li></ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-ca="Back-end i dades" data-en="Back-end &amp; data">Back-end i dades</h3>
+              <ul class="chips" role="list"><li>Node.js</li><li>Express</li><li>REST · OpenAPI</li><li>WebSockets</li><li>JWT</li><li>MongoDB</li><li>MySQL</li><li>PostgreSQL</li><li>Firebase</li><li>DBeaver</li></ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-ca="DevOps i qualitat" data-en="DevOps &amp; quality">DevOps i qualitat</h3>
+              <ul class="chips" role="list"><li>Git</li><li>GitHub Actions</li><li>Docker</li><li>SonarCloud</li><li>Jest</li><li>Render</li><li>GitHub Pages</li></ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-ca="Client, mòbil i jocs" data-en="Client, mobile &amp; games">Client, mòbil i jocs</h3>
+              <ul class="chips" role="list"><li>Flutter</li><li>Unity</li><li>OpenGL</li><li>WebAssembly</li><li>Java Swing</li></ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-ca="Metodologia" data-en="Ways of working">Metodologia</h3>
+              <ul class="chips" role="list"><li>Scrum</li><li>Taiga</li><li data-ca="Revisió de codi" data-en="Code review">Revisió de codi</li><li>Trello</li><li>Slack</li></ul>
+            </div>
+            <div class="skill-group">
+              <h3 data-ca="Idiomes" data-en="Languages">Idiomes</h3>
+              <ul class="language-list" role="list">
+                <li><span data-ca="Català" data-en="Catalan">Català</span><span class="language-level" data-ca="Natiu" data-en="Native">Natiu</span></li>
+                <li><span data-ca="Castellà" data-en="Spanish">Castellà</span><span class="language-level" data-ca="Natiu" data-en="Native">Natiu</span></li>
+                <li><span data-ca="Anglès" data-en="English">Anglès</span><span class="language-level" data-ca="Fluid" data-en="Fluent">Fluid</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer class="site-footer section-shell">
-      <a class="wordmark" href="#top">Hèctor Gutiérrez</a>
-      <p>© <span id="year">2026</span> Hèctor Gutiérrez</p>
-      <p data-ca="Fet amb curiositat a Barcelona." data-en="Made with curiosity in Barcelona.">Fet amb curiositat a Barcelona.</p>
-      <div class="social-links">
-        <a href="https://github.com/hectorgutierrezz" target="_blank" rel="noreferrer">GitHub ↗</a>
-        <a href="https://www.linkedin.com/in/hector-gutierrez-143981356/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-        <a href="mailto:hectorgujo@gmail.com">Email ↗</a>
+    <footer class="site-footer" id="contact">
+      <div class="container contact">
+        <div class="contact-copy">
+          <p class="eyebrow"><span>06</span><span data-ca="Contacte" data-en="Contact">Contacte</span></p>
+          <h2 data-ca="Parlem?" data-en="Let's talk">Parlem?</h2>
+          <p data-ca="Estic obert a noves oportunitats en desenvolupament de software, sobretot en back-end. Escriu-me i et respondré tan aviat com pugui." data-en="I'm open to new software development opportunities, especially in back-end. Drop me a line and I'll get back to you as soon as I can.">Estic obert a noves oportunitats en desenvolupament de software, sobretot en back-end. Escriu-me i et respondré tan aviat com pugui.</p>
+        </div>
+        <div class="contact-actions">
+          <div class="email-row">
+            <a class="contact-email" href="mailto:hectorgujo@gmail.com">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+              hectorgujo@gmail.com
+            </a>
+            <button type="button" class="copy-button" data-email="hectorgujo@gmail.com" aria-label="Copia el correu" data-ca-aria="Copia el correu" data-en-aria="Copy email">
+              <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"/></svg>
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"/></svg>
+              <span class="copy-label" data-ca="Copia" data-en="Copy">Copia</span>
+            </button>
+          </div>
+          <div class="contact-links">
+            <a class="button button-secondary" href="https://www.linkedin.com/in/hector-gutierrez-143981356/" target="_blank" rel="noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn
+            </a>
+            <a class="button button-secondary" href="https://github.com/hectorgutierrezz" target="_blank" rel="noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="year">2026</span> Hèctor Gutiérrez · Barcelona</p>
+        <p data-ca="Fet a mà amb HTML, CSS i JavaScript, sense frameworks." data-en="Hand-built with HTML, CSS and JavaScript, no frameworks.">Fet a mà amb HTML, CSS i JavaScript, sense frameworks.</p>
       </div>
     </footer>
   </body>
