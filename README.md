@@ -1,5 +1,7 @@
 # Hèctor Gutiérrez — Portfolio
 
+**Live site:** <https://hectorgutierrezz.github.io/portfolio/> · English version: <https://hectorgutierrezz.github.io/portfolio/?lang=en>
+
 Static, bilingual (Catalan / English) portfolio built with plain HTML, CSS and JavaScript. There is no build step and it is ready to publish with GitHub Pages.
 
 ## Structure
